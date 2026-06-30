@@ -1,0 +1,30 @@
+# Python standard gitignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Local FAISS index & loaded document cache
+# (These contain runtime state and binary index files which should not be in Git)
+documents.json
+faiss_index_bin
+faiss_index.bin
+
+# IDE and Project settings
+.vscode/
+.idea/
+.DS_Store
