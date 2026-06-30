@@ -48,21 +48,4 @@ If you have Python 3 and wish to run locally:
 
 ---
 
-## 📤 GitHub Upload Guide
 
-To keep your GitHub repository clean, avoid pushing machine-specific virtual environments, compiled caches, or runtime database backups. The `.gitignore` is configured to handle this automatically:
-
-### ✅ Upload to GitHub:
-* `main.py`
-* `search.py`
-* `data.py`
-* `requirements.txt`
-* `Colab_Notebook.ipynb`
-* `.gitignore`
-* `README.md`
-
-### ❌ Excluded from GitHub (Do NOT Upload):
-* **`.venv/`** or **`venv/`**: Contains python packages (like PyTorch and FAISS) which total 1GB+ and will crash Git sync. Let others install them fresh via `requirements.txt`.
-* **`__pycache__/`**: Python bytecode generated at runtime.
-* **`faiss_index.bin`**: Serialized binary vector catalog (the server builds this dynamically on start).
-* **`documents.json`**: Local DB cache.
